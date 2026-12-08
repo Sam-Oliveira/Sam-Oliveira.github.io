@@ -33,4 +33,4 @@ My goal is to create decision-making systems that can **learn continually** as t
 
 Previously, I did my Master's in Machine Learning at [University College London](https://www.ucl.ac.uk/), where I worked on Inverse Reinforcement Learning approaches with diffusion models; and I completed my undergraduate degree at [Imperial College London](https://www.imperial.ac.uk/), where I applied streaming probabilistic algorithms (Sequential Monte-Carlo) to eczema prediction.
 
-Outside of research, you can most likely find me at the tennis court, or swimming.
+Outside of research, you can most likely find me at a tennis court.
